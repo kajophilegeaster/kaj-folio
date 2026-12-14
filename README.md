@@ -8,7 +8,8 @@ Dépôt officiel du portfolio personnel de **Kidjock Agnangma Jésida** (*Kaj Ge
 
 ## Aperçu
 
-![Aperçu du portfolio](https://vercel.app)
+![Aperçu du portfolio](lien-vers-votre-capture-decran.png)
+*(Remplacez ce lien par le chemin vers une image de votre interface, par exemple `./preview.png`)*
 
 ---
 
