@@ -1,8 +1,8 @@
 # 🌐 Kaj Geazy — Portfolio Développeur Full Stack & Trader
 
-Dépôt officiel du portfolio personnel de **Kidjock AGNANGMA Jésida** (*Kaj Geazy*), étudiant en deuxième année de **DUT Génie Informatique** à l'**IUT de Douala** (Cameroun) et trader sur les marchés financiers.
+Dépôt officiel du portfolio personnel de **Kidjock Agnangma Jésida** (*Kaj Geazy*), étudiant en deuxième année de **DUT Génie Informatique** à l'**IUT de Douala** (Cameroun) et trader sur les marchés financiers.
 
-🔗 **Accéder au site en ligne :** [https://kaj-folio.vercel.app/](https://kaj-folio.vercel.app/)
+🔗 **Accéder au site en ligne :** [https://vercel.app](https://vercel.app)
 
 ---
 
@@ -55,11 +55,11 @@ Ouvrez ensuite le dossier dans votre éditeur de code et lancez votre serveur lo
 
 Disponible pour des stages académiques, missions freelance et collaborations techniques :
 
-- **Portfolio :** [https://kaj-folio.vercel.app/](https://kaj-folio.vercel.app/)
+- **Portfolio :** [https://vercel.app](https://vercel.app)
 - **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
 - **WhatsApp / Téléphone :** +237 654 259 762
+- **LinkedIn :** [Jesida Kidjock AGNANGMA](https://www.linkedin.com/in/jesida-kidjock-agnangma-135774395/)
 - **GitHub :** [@kajophilegeaster](https://github.com)
-- **LinkedIn :** [https://linkedin.com](https://linkedin.com)
 - **X (Twitter) :** [@kajophilegeaster](https://x.com)
 
 ---
