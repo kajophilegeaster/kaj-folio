@@ -1,113 +1,67 @@
-<div align="center">
+# 🌐 Kaj Geazy — Portfolio Développeur Full Stack & Trader
 
-<!-- Bannière animée noir brillant -->
-<img src="https://vercel.app" width="100%" />
+Dépôt officiel du portfolio personnel de **Kidjock Agnangma Jésida** (*Kaj Geazy*), étudiant en deuxième année de **DUT Génie Informatique** à l'**IUT de Douala** (Cameroun) et trader sur les marchés financiers.
 
-<!-- Texte animé effet machine à écrire -->
-<a href="https://vercel.app">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Boutons d'action lumineux -->
-<a href="https://vercel.app">
-  <img src="https://shields.io🌐_VISITER_LE_PORTFOLIO-050505?style=for-the-badge&logo=vercel&logoColor=00F5D4" />
-</a>
-<a href="https://linkedin.com">
-  <img src="https://shields.io" />
-</a>
-<a href="mailto:kajophilegeaster@gmail.com">
-  <img src="https://shields.io" />
-</a>
-
-</div>
+🔗 **Accéder au site en ligne :** [https://vercel.app](https://vercel.app)
 
 ---
 
-<!-- Aperçu du site avec bordure sombre -->
-<div align="center">
-  <a href="https://vercel.app">
-    <img src="https://vercel.app" alt="Aperçu Kaj Folio" width="85%" style="border-radius: 12px;" />
-  </a>
-</div>
+## Aperçu
+
+![Aperçu du portfolio](https://vercel.app)
 
 ---
 
-## ⚡ À propos de moi
+## À propos
 
-<div align="center">
+Basé à **Douala**, je conçois des applications web complètes et j'interviens sur les marchés synthétiques et le Forex :
 
-| 💻 Développement Full Stack | 📈 Trading & Algorithmique |
-| :--- | :--- |
-| Étudiant en 2ᵉ année de **DUT Génie Informatique** à l'**IUT de Douala**. Je conçois des applications web complètes, rapides et responsives avec **PHP**, **React.js**, **Node.js**, **Python** et **MySQL**. | Trader actif sur **Deriv** (indices **Boom & Crash**, Forex, métaux précieux) via **Moyennes Mobiles & RSI**. Objectif actuel : automatiser ma stratégie avec un **bot en Python**. |
-
-</div>
+- **Développement Full Stack :** Spécialisé en **PHP**, **JavaScript / React.js**, **Node.js**, **Python** et **SQL**, avec une attention particulière portée à la propreté du code et à l'expérience utilisateur.
+- **Trading & Algorithmique :** Actif sur **Deriv** (indices Boom & Crash, Forex, métaux précieux) à l'aide d'indicateurs techniques (Moyennes Mobiles, RSI), avec pour objectif l'automatisation de mes stratégies via un bot en **Python**.
 
 ---
 
-## 🛠️ Stack Technique & Outils
+## Projets présentés sur le portfolio
 
-<div align="center">
-
-<!-- Badges noir brillant avec logos néon -->
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![TailwindCSS](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-<br/>
-![PHP](https://shields.io)
-![NodeJS](https://shields.io)
-![Python](https://shields.io)
-![MySQL](https://shields.io)
-![Linux](https://shields.io)
-![Git](https://shields.io)
-
-</div>
+- **SonoCity** *(Tailwind CSS, MySQL, JavaScript)* — Système intelligent de suivi et d'analyse de la pollution sonore en temps réel à Douala.
+- **Kaj Shop** *(PHP, MySQL, CSS, JavaScript)* — Plateforme e-commerce complète incluant catalogue, panier, commandes et espace d'administration.
+- **Kajalist** *(React, TypeScript, WebSocket)* — Gestionnaire de tâches interactif avec mises à jour dynamiques.
 
 ---
 
-## 🚀 Projets Phares
+## Stack & Environnement
 
-<div align="center">
-
-| Projet | Description | Stack | Lien |
-| :--- | :--- | :--- | :---: |
-| **🔊 SonoCity** | Surveillance et analyse intelligente de la pollution sonore en temps réel à Douala. | `Tailwind` `JS` `MySQL` | [Voir →](https://vercel.app) |
-| **🛒 Kaj Shop** | Plateforme e-commerce complète avec panier, commandes et panneau d'administration. | `PHP` `MySQL` `JS` `CSS` | [Voir →](https://vercel.app) |
-| **✅ Kajalist** | Gestionnaire de tâches moderne et interactif en temps réel. | `React` `TypeScript` `WebSocket` | [Voir →](https://vercel.app) |
-
-</div>
+- **Front-End :** HTML5, CSS3, Tailwind CSS, JavaScript, TypeScript, React.js
+- **Back-End :** PHP, Node.js, Python, MySQL
+- **Outils & Systèmes :** Git, GitHub, VS Code, XAMPP, Linux (Fedora), Windows
 
 ---
 
-## 📊 Statistiques GitHub (Thème Noir Brillant)
+## Installation en local
 
-<div align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://vercel.app" height="165" />
-</div>
+```bash
+# Cloner ce dépôt
+git clone https://github.com
 
-<!-- Ligne d'activité animée façon trading -->
-<div align="center">
-  <img src="https://vercel.app" width="95%" />
-</div>
+# Entrer dans le répertoire
+cd kaj-folio
+```
+
+Ouvrez ensuite le dossier dans votre éditeur de code et lancez votre serveur local (via VS Code Live Server ou votre environnement Node/XAMPP).
 
 ---
 
-## 📬 Me contacter
+## Contact & Réseaux
 
-<div align="center">
+Disponible pour des stages académiques, missions freelance et collaborations techniques :
 
-- 🌐 **Portfolio :** [https://vercel.app](https://vercel.app)
-- 📧 **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
-- 💬 **WhatsApp :** `+237 654 259 762`
-- 💼 **LinkedIn :** [Jesida Kidjock AGNANGMA](https://linkedin.com)
-- 𝕏 **X (Twitter) :** [@kajophilegeaster](https://x.com)
+- **Portfolio :** [https://vercel.app](https://vercel.app)
+- **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
+- **WhatsApp / Téléphone :** +237 654 259 762
+- **LinkedIn :** [Jesida Kidjock AGNANGMA](https://www.linkedin.com/in/jesida-kidjock-agnangma-135774395/)
+- **GitHub :** [@kajophilegeaster](https://github.com)
+- **X (Twitter) :** [@kajophilegeaster](https://x.com)
 
-</div>
+---
 
-<!-- Vague animée de fin -->
-<img src="https://vercel.app" width="100%" />
+*© 2025–2026 Kaj Geazy — Kidjock Agnangma Jésida*
