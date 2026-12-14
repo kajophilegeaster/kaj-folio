@@ -1,64 +1,68 @@
-# 🌐 Portfolio — Kidjock AGNANGMA Jésida (Kajgeazy)
+# 🌐 Kaj Geazy — Portfolio Développeur Full Stack & Trader
 
-Bienvenue sur le dépôt officiel de mon portfolio personnel ! Étudiant camerounais en génie informatique à l'**IUT de Douala**, je conçois et développe des solutions web, logicielles et graphiques.
+Dépôt officiel du portfolio personnel de **Kidjock Agnangma Jésida** (*Kaj Geazy*), étudiant en deuxième année de **DUT Génie Informatique** à l'**IUT de Douala** (Cameroun) et trader sur les marchés financiers.
 
-🔗 **Voir le portfolio en ligne :** [https://vercel.app](https://vercel.app)
-
----
-
-## À propos de moi
-
-Connu sous le pseudonyme **Kajgeazy** (ou **Kajophilegeaster** sur GitHub), je suis passionné par le développement d'applications et le design numérique. Mon objectif est de transformer des idées en solutions digitales fonctionnelles, modernes et accessibles.
+🔗 **Accéder au site en ligne :** [https://vercel.app](https://vercel.app)
 
 ---
 
-## Mes domaines d'expertise & Services
+## Aperçu
 
-- **Développement Web & Applicatif :** Création de sites vitrines, applications web et logiciels sur mesure.
-- **UI/UX & Design Graphique :** Web Design, création de logos, illustrations et identités visuelles.
-- **CMS & Gestion :** Conception sous WordPress, gestion de l'information et conseil IT.
+![Aperçu du portfolio](https://vercel.app)
 
 ---
 
-## Aperçu des projets mis en avant
+## À propos
 
-Ce portfolio regroupe plusieurs de mes réalisations disponibles sur mon profil GitHub :
+Basé à **Douala**, je conçois des applications web complètes et j'interviens sur les marchés synthétiques et le Forex :
 
-- **Dream-Journal :** Application web dédiée à l'écriture et au suivi des rêves.
-- **NOISE-MONITOR :** Système de surveillance et de suivi sonore.
-- **SonqUrban & SonqCity :** Projets orientés gestion urbaine et solutions connectées.
-- **kaj-shop & cal_kaj :** Plateforme e-commerce et utilitaire de calculatrice interactive.
+- **Développement Full Stack :** Spécialisé en **PHP**, **JavaScript / React.js**, **Node.js**, **Python** et **SQL**, avec une attention particulière portée à la propreté du code et à l'expérience utilisateur.
+- **Trading & Algorithmique :** Actif sur **Deriv** (indices Boom & Crash, Forex, métaux précieux) à l'aide d'indicateurs techniques (Moyennes Mobiles, RSI), avec pour objectif l'automatisation de mes stratégies via un bot en **Python**.
 
-> 💡 *Astuce : Vous pouvez glisser une capture d'écran de `kaj-folio.vercel.app` ici en remplaçant la ligne ci-dessous.*
-> `![Aperçu du portfolio](./assets/preview.png)`
+---
+
+## Projets présentés sur le portfolio
+
+- **SonoCity** *(Tailwind CSS, MySQL, JavaScript)* — Système intelligent de suivi et d'analyse de la pollution sonore en temps réel à Douala.
+- **Kaj Shop** *(PHP, MySQL, CSS, JavaScript)* — Plateforme e-commerce complète incluant catalogue, panier, commandes et espace d'administration.
+- **Kajalist** *(React, TypeScript, WebSocket)* — Gestionnaire de tâches interactif avec mises à jour dynamiques.
+
+---
+
+## Stack & Environnement
+
+- **Front-End :** HTML5, CSS3, Tailwind CSS, JavaScript, TypeScript, React.js
+- **Back-End :** PHP, Node.js, Python, MySQL
+- **Outils & Systèmes :** Git, GitHub, VS Code, XAMPP, Linux (Fedora), Windows
 
 ---
 
 ## Installation en local
 
-Si vous souhaitez cloner et explorer le code source de ce portfolio sur votre machine :
-
 ```bash
-# Cloner le dépôt
+# Cloner ce dépôt
 git clone https://github.com
 
-# Accéder au dossier du projet
+# Entrer dans le répertoire
 cd kaj-folio
 ```
 
-Ouvrez ensuite le projet dans votre éditeur de code (VS Code) ou lancez-le selon le framework utilisé (`npm install` puis `npm run dev` si vous utilisez React/Vite/Next.js).
+Ouvrez ensuite le dossier dans votre éditeur de code et lancez votre serveur local (par exemple via VS Code Live Server ou votre environnement Node/XAMPP selon votre configuration).
 
 ---
 
-## Me contacter
+## Contact & Réseaux
 
-Je suis ouvert aux opportunités de stage, collaborations et missions freelance :
+Disponible pour des stages académiques, missions freelance et collaborations techniques :
 
-- **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
 - **Portfolio :** [kaj-folio.vercel.app](https://vercel.app)
-- **LinkedIn :** [Jesida Kidjock AGNANGMA](https://linkedin.com)
+- **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
+- **WhatsApp / Téléphone :** +237 654 259 762
 - **GitHub :** [@kajophilegeaster](https://github.com)
+- **LinkedIn :** [https://linkedin.com](https://linkedin.com)
+- **X (Twitter) :** [@kajophilegeaster](https://x.com)
 
 ---
 
-*Merci de votre visite ! N'hésitez pas à laisser une ⭐ sur ce dépôt si vous appréciez mon travail.*
+*© 2025–2026 Kaj Geazy — Kidjock Agnangma Jésida*
+
