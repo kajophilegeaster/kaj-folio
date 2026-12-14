@@ -1,57 +1,64 @@
-# 🌐 Mon Portfolio — Kajophilegeaster
+# 🌐 Portfolio — Kidjock AGNANGMA Jésida (Kajgeazy)
 
-Bienvenue sur le dépôt de mon portfolio personnel ! Ce projet présente mon parcours, mes compétences techniques et mes réalisations en développement.
+Bienvenue sur le dépôt officiel de mon portfolio personnel ! Étudiant camerounais en génie informatique à l'**IUT de Douala**, je conçois et développe des solutions web, logicielles et graphiques.
 
-🔗 **Voir le site en ligne :** [https://github.io](https://github.io) *(à activer dans Settings > Pages)*
+🔗 **Voir le portfolio en ligne :** [https://vercel.app](https://vercel.app)
 
 ---
 
-## Aperçu du projet
+## À propos de moi
 
-> 💡 *Conseil : Ajoutez ici une capture d'écran de votre page d'accueil en glissant une image directement dans l'éditeur GitHub.*
+Connu sous le pseudonyme **Kajgeazy** (ou **Kajophilegeaster** sur GitHub), je suis passionné par le développement d'applications et le design numérique. Mon objectif est de transformer des idées en solutions digitales fonctionnelles, modernes et accessibles.
+
+---
+
+## Mes domaines d'expertise & Services
+
+- **Développement Web & Applicatif :** Création de sites vitrines, applications web et logiciels sur mesure.
+- **UI/UX & Design Graphique :** Web Design, création de logos, illustrations et identités visuelles.
+- **CMS & Gestion :** Conception sous WordPress, gestion de l'information et conseil IT.
+
+---
+
+## Aperçu des projets mis en avant
+
+Ce portfolio regroupe plusieurs de mes réalisations disponibles sur mon profil GitHub :
+
+- **Dream-Journal :** Application web dédiée à l'écriture et au suivi des rêves.
+- **NOISE-MONITOR :** Système de surveillance et de suivi sonore.
+- **SonqUrban & SonqCity :** Projets orientés gestion urbaine et solutions connectées.
+- **kaj-shop & cal_kaj :** Plateforme e-commerce et utilitaire de calculatrice interactive.
+
+> 💡 *Astuce : Vous pouvez glisser une capture d'écran de `kaj-folio.vercel.app` ici en remplaçant la ligne ci-dessous.*
 > `![Aperçu du portfolio](./assets/preview.png)`
 
 ---
 
-## Fonctionnalités
+## Installation en local
 
-- **Présentation personnelle :** Mon profil, mon parcours et mes objectifs.
-- **Galerie de projets :** Mise en avant de mes créations (comme *Dream-Journal*, *NOISE-MONITOR*, *kaj-shop*, etc.).
-- **Design Responsive :** Adapté aux ordinateurs, tablettes et smartphones.
-- **Formulaire / Liens de contact :** Pour me joindre facilement.
+Si vous souhaitez cloner et explorer le code source de ce portfolio sur votre machine :
 
----
+```bash
+# Cloner le dépôt
+git clone https://github.com
 
-## Technologies utilisées
+# Accéder au dossier du projet
+cd kaj-folio
+```
 
-- **Langages :** HTML5, CSS3, JavaScript *(modifiez selon votre stack : React, Tailwind, etc.)*
-- **Outils & Hébergement :** Git, GitHub, GitHub Pages
-
----
-
-## Lancer le projet en local
-
-Si vous souhaitez tester le projet sur votre ordinateur :
-
-1. **Cloner le dépôt :**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Ouvrir le dossier :**
-   ```bash
-   cd kaj-folio
-   ```
-3. **Lancer le site :**
-   Ouvrez simplement le fichier `index.html` dans votre navigateur web (ou utilisez l'extension *Live Server* sur VS Code).
+Ouvrez ensuite le projet dans votre éditeur de code (VS Code) ou lancez-le selon le framework utilisé (`npm install` puis `npm run dev` si vous utilisez React/Vite/Next.js).
 
 ---
 
 ## Me contacter
 
+Je suis ouvert aux opportunités de stage, collaborations et missions freelance :
+
+- **Email :** [kajophilegeaster@gmail.com](mailto:kajophilegeaster@gmail.com)
+- **Portfolio :** [kaj-folio.vercel.app](https://vercel.app)
+- **LinkedIn :** [Jesida Kidjock AGNANGMA](https://linkedin.com)
 - **GitHub :** [@kajophilegeaster](https://github.com)
-- **LinkedIn :** [Votre nom ou pseudo](#)
-- **Email :** votre.email@exemple.com
 
 ---
 
-*Merci de votre visite ! N'hésitez pas à laisser une ⭐ sur le dépôt si le projet vous plaît.*
+*Merci de votre visite ! N'hésitez pas à laisser une ⭐ sur ce dépôt si vous appréciez mon travail.*
